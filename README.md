@@ -100,12 +100,13 @@ Other arguments can be modified by users:
 
 
 #### 2.2. Running MolSCISSOR with optimization option (continue running from last checkpoint)
-This is applied when previous optimization processes were terminated prior to finishing `iter` steps.
+This is applied when previous optimization processes were terminated prior to finishing `iter` steps using the `namestudy` checkpoint.
 ```
 molscissor      -active Data/example/active.smi \
                 -inactive Data/example/inactive.smi \
                 -algo molscissor \
                 -continue_tune \
+                -namestudy name_of_the_previous_ckpt \
                 -outdir result 
 ```
 
